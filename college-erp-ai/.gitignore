@@ -1,0 +1,15 @@
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+backend/__pycache__/
+backend/**/__pycache__/
+
+.DS_Store
